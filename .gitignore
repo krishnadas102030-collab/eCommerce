@@ -1,0 +1,10 @@
+myenv/
+
+_pycache_/
+*.py[cod]
+
+db.sqlite3
+
+.env
+
+.vscode
